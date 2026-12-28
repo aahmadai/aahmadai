@@ -3,12 +3,12 @@
 ### :man_technologist:
 
 🔭 I’m currently working on: 
-  - Appoloppa -  app store of ongoing apps
-  - SodaCollectiv - open source collection of AI models and tools for hybrid cognitive architecture
-  - Kodiwerks - ongoing SaaS project
-  - Trividian - ongoing SaaS project
-  - Kodinki - ongoing deeptech project
-  - various websites, socials, open source experiments, and publications
+- Appoloppa -  app store of ongoing apps
+- SodaCollectiv - open source collection of AI models and tools for hybrid cognitive architecture
+- Kodiwerks - ongoing SaaS project
+- Trividian - ongoing SaaS project
+- Kodinki - ongoing deeptech project
+- various websites, socials, open source experiments, and publications
 
 💼 I'm open to AI/NLP/Semantic contract work (remote: UK/USA/EU · hybrid: UK)
 
