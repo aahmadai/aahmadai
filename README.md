@@ -11,6 +11,7 @@
   - various websites, socials, open source experiments, and publications
 
 💼 I'm open to AI/NLP/Semantic contract work (remote: UK/USA/EU · hybrid: UK)
+
 📫 How to reach me: [kodizant](https://www.kodizant.com)
 
 <!--
